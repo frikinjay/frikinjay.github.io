@@ -55,7 +55,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--nav-h) + 12px); 
-    background-image: url("https://minecraft.wiki/images/Deep_Freeze_Promo.jpeg");
+    background-image: url("https://minecraft.wiki/images/Deep_Freeze_Key_Art.png");
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center;
