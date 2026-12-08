@@ -55,7 +55,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--nav-h) + 12px); 
-    background-image: url("https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/FGD-26_Video-Banner-A_Trailer-Thumbnail_1920x1080.jpg");
+    background-image: url("https://minecraft.wiki/images/Deep_Freeze_Promo.jpeg");
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center;
